@@ -4,7 +4,7 @@
 
 The full file: 94,510 football matches from 44 European top divisions, from the Eredivisie to the Süper Lig, August 2016 to November 30, 2026. Opening and closing odds of Pinnacle (from September 2018), Bet365 (the whole period), Unibet (from April 2017), Betsson (from July 2022) and Betfair (from November 2023). One row per match: 1X2, Over/Under goals and Asian handicap, plus the half-time markets of Bet365, each price with the time it was recorded (UTC), next to the score.
 
-⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=readme_top)** — monthly updates available
+⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/44-european-football-leagues-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=whop_readme_top)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=readme_top) — monthly updates available
 
 ---
 
@@ -112,7 +112,7 @@ A question before buying: contact@oliviersportsdata.com
 
 ---
 
-👉 ⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=readme_bottom)** 👈
+👉 ⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/44-european-football-leagues-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=whop_readme_bottom)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=readme_bottom) 👈
 
 *Olivier Sports Data — From Chicken Area 🐔*
 Hand-built historical sports market data.

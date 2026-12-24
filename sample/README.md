@@ -5,7 +5,7 @@ closing prices with their times, corners, snapshots of other bookmakers, team st
 statistics. All tables join on `Match_ID`.
 
 **The file on sale for 44 European Leagues is a different one**: one row per match, with the opening and closing odds of Pinnacle, Bet365,
-Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=sample_readme&utm_campaign=oel_open_close&utm_content=custom_files)**.
+Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Whop](https://whop.com/oliviersportsdata/44-european-football-leagues-opening-closing-odds/?utm_source=github&utm_medium=sample_readme&utm_campaign=oel_open_close&utm_content=whop_custom_files)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=sample_readme&utm_campaign=oel_open_close&utm_content=custom_files).
 
 **To order the tables of this folder**, send your list (competitions, seasons, bookmakers, markets) to
 contact@oliviersportsdata.com: I confirm the coverage first, then build the file from the same data, with the same checks.
@@ -65,7 +65,7 @@ contact@oliviersportsdata.com: I confirm the coverage first, then build the file
 | OtherEurope_Opening_Closing_Odds.csv / .xlsx | 44 | match: opening and closing price with its time, per bookmaker and market, corners included | CSV + XLSX |
 | OtherEurope_Team_Stats.csv / .xlsx | 88 | match x team | CSV + XLSX |
 | OtherEurope_Coverage.csv / .xlsx | 482 | competition x season: what my records hold, in %, up to September 30, 2026 | CSV + XLSX |
-| odds_timestamped/OtherEurope_Odds_Timestamped_<CODE>.csv.gz | 94,168 | price update (bookmaker x market x time) | 44 gzip CSV |
+| odds_timestamped/OtherEurope_Odds_Timestamped_<CODE>.csv.gz | 93,003 | price update (bookmaker x market x time) | 44 gzip CSV |
 | bookmaker_snapshots/OtherEurope_Bookmaker_Snapshots_<CODE>.csv.gz | 2,762 | snapshot of another bookmaker (match x book x market x snapshot) | 44 gzip CSV |
 | events/OtherEurope_Events_<CODE>.csv.gz | 1,091 | match event | 44 gzip CSV |
 | lineups/OtherEurope_Lineups_<CODE>.csv.gz | 971 | player in a match squad | 44 gzip CSV |
@@ -77,6 +77,7 @@ Comma-separated, UTF-8 with BOM, "." decimals.
 ## Corrected on December 24, 2026
 
 - 2,103 timestamped quotes out of 96,262 are taken out or corrected: old prices sent again during the match, and Bet365 totals listed under a line 0.25 goal off.
+- Betfair: until December 17, 2025 the source recorded two price lists one after the other. Only the main one, with the better prices, is kept: 1,165 quotes are taken out, and the closing price is corrected on 1 match.
 - Corrected prices or times: Bet365 closing on 1 match.
 - Left empty because the price was too old or contradicted by the other bookmakers: Bet365 closing on 1 match; Unibet closing on 2 matches.
 - 282 snapshots of the other bookmakers out of 2,916 are taken out or corrected: a sign reversed on the handicap, a book whose feed had become unreliable, or a time counted from a wrong kickoff.
