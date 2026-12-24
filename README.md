@@ -6,6 +6,8 @@ The full file: 94,510 football matches from 44 European top divisions, from the 
 
 ⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/44-european-football-leagues-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=whop_readme_top)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/aplpqd?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=readme_top) — monthly updates available
 
+🎯 **Only need one league?** The [Eredivisie](https://whop.com/oliviersportsdata/eredivisie-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_eredivisie_top) and the [Süper Lig](https://whop.com/oliviersportsdata/super-lig-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_super_lig_top) are also sold on their own: see [the table below](#one-competition-at-a-time).
+
 ---
 
 ## What's in this sample
@@ -40,6 +42,20 @@ df = pd.read_csv("opening_closing_sample/European_Leagues_44_Opening_Closing_Odd
 - Baltics and Eastern Europe: Estonia, Latvia, Lithuania, Ukraine, Belarus, Moldova, Russia
 - Caucasus, Kazakhstan, Israel and Malta: Georgia, Armenia, Azerbaijan, Kazakhstan, Israel, Malta
 
+## One competition at a time
+
+These competitions are also sold on their own: one file for the match odds, another for the corners and cards. Monthly updates are available for each file.
+
+| Competition | Opening & closing odds | Corners & cards odds |
+|---|---|---|
+| Eredivisie | [Whop](https://whop.com/oliviersportsdata/eredivisie-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_eredivisie_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/ebsiaa?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_eredivisie_gumroad) | [Whop](https://whop.com/oliviersportsdata/eredivisie-corners-odds-pinnacle-2021-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_eredivisie_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/pdrasq?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_eredivisie_gumroad) (corners only) |
+| Süper Lig | [Whop](https://whop.com/oliviersportsdata/super-lig-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_super_lig_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/fbyaubo?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=one_super_lig_gumroad) | [Whop](https://whop.com/oliviersportsdata/super-lig-corners-odds-pinnacle-2021-2026/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_super_lig_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/cipwiy?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_super_lig_gumroad) (corners only) |
+| Scottish Premiership | – | [Whop](https://whop.com/oliviersportsdata/scottish-premiership-corners-odds/?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_scottish_premiership_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/gxpxo?utm_source=github&utm_medium=repo&utm_campaign=oel_open_close&utm_content=corners_scottish_premiership_gumroad) (corners only) |
+
+- **Opening & closing odds**: from the 2020/21 season, Pinnacle, Bet365, 1xBet and Unibet at the opening and at the closing, Betfair Exchange at the closing. 1X2, Over/Under goals and Asian handicap, each price with its time (UTC).
+- **Corners & cards odds**: from the 2021/22 season, Pinnacle's opening and closing odds with their times, next to the count the bets were settled on. Free sample: [25 matches, 21 competitions](https://github.com/ovignez-hash/football-corners-cards-odds-pinnacle).
+- This pack goes further back, to August 2016, and its five books are not exactly the same: Betsson and Betfair Sportsbook instead of 1xBet and Betfair Exchange.
+
 ## Coverage, book by book (full file)
 
 Matches with a closing price, and median time of the first and last 1X2 price before kickoff.
@@ -68,7 +84,7 @@ Stated up front rather than discovered after paying.
 - Bet365's Over/Under since October 26, 2025: the source often shifted the line by 0.25 goal. 283 openings and closings were corrected against Pinnacle and Betsson; 363 others could not be checked and are kept as published.
 - Odds settle on the 90 minutes: extra time is in separate columns.
 - The data starts on August 28, 2016, so the seasons under way on that date are incomplete. It runs through November 30, 2026.
-- No corners, cards, player props or match statistics here: corners and cards are in separate files.
+- No corners, cards, player props or match statistics here: corners and cards are in [separate files, one per competition](#one-competition-at-a-time).
 
 ## One real match
 
