@@ -28,7 +28,7 @@ df = pd.read_csv("opening_closing_sample/European_Leagues_44_Opening_Closing_Odd
 |---|---|
 | Matches | 94,510 |
 | Competitions | 44 leagues |
-| Prices | 4,204,272, decimal, each with its time (UTC) |
+| Prices | 4,204,282, decimal, each with its time (UTC) |
 | Columns | 142 |
 | Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
@@ -48,7 +48,7 @@ Matches with a closing price, and median time of the first and last 1X2 price be
 |---|---|---:|---:|---:|---:|---:|
 | Pinnacle | Sep 2018 | 67,946 | 68,114 | 28,090 | 42 hours | 5 minutes |
 | Bet365 | Aug 2016 | 88,719 | 88,416 | 88,377 | 4 days | 26 minutes |
-| Unibet | Apr 2017 | 72,820 | 73,208 | – | 24 hours | 2.8 hours |
+| Unibet | Apr 2017 | 72,821 | 73,209 | – | 24 hours | 2.8 hours |
 | Betfair (Sportsbook) | Nov 2023 | 18,136 | – | – | 5 days | 6 minutes |
 | Betsson | Jul 2022 | 33,432 | 28,982 | – | 2 hours | 10 minutes |
 
